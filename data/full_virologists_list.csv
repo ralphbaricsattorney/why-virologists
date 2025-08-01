@@ -1,0 +1,61 @@
+Name,Institution,Research Focus,Notable Contributions
+Trevor Bedford,Fred Hutchinson Cancer Center (USA),"Computational virology, viral evolution","Co-developed Nextstrain, tracked SARS-CoV-2 evolution"
+Andrew Rambaut,University of Edinburgh (UK),"Viral phylogenetics, outbreak origins","Analyzed Ebola, Zika, and SARS-CoV-2 genomes"
+Edward C. Holmes,University of Sydney (Australia),"RNA virus evolution, pandemic origins",Co-authored first SARS-CoV-2 genome paper
+Pardis Sabeti,Broad Institute of MIT and Harvard (USA),Genomics of viral outbreaks,Sequenced Ebola genomes during outbreak
+Nick Loman,University of Birmingham (UK),"Real-time sequencing, pathogen genomics",Used MinION sequencing for Ebola/Zika
+Richard Neher,University of Basel (Switzerland),"Viral population dynamics, phylogenetics","Co-developed Nextstrain, influenza modeling"
+Tanja Stadler,ETH Zurich (Switzerland),Phylodynamics of viral outbreaks,COVID-19 genomic tracking for Swiss response
+Oliver Pybus,University of Oxford (UK),Virus phylogeny and epidemiology,"Coined 'phylodynamics', studied HIV, HCV"
+Emma Hodcroft,University of Bern (Switzerland),"Genomic epidemiology, influenza, SARS-CoV-2",Contributed to SARS-CoV-2 tracking on Nextstrain
+Elodie Ghedin,NIH (USA),"Respiratory virus genomics, human virome",MacArthur Fellow for work on influenza diversity
+Jesse D. Bloom,Fred Hutchinson Cancer Center (USA),"Viral evolution, antigenic drift",Mapped spike protein mutations in SARS-CoV-2
+Bette Korber,Los Alamos National Laboratory (USA),"Viral sequence analysis, vaccine design",Identified SARS-CoV-2 D614G mutation
+Eugene Koonin,"NCBI, NIH (USA)","Computational virology, virus evolution",Proposed viral quasispecies theory
+Michael Worobey,University of Arizona (USA),"Pandemic origins, virus phylogenetics","Traced HIV origins, SARS-CoV-2 emergence"
+Colin Parrish,Cornell University (USA),Cross-species virus transmission,Studied parvovirus emergence in dogs
+Esteban Domingo,Centro de Biología Molecular (Spain),"RNA virus mutation, quasispecies theory",Pioneered lethal mutagenesis as antiviral
+Derek J. Smith,University of Cambridge (UK),"Antigenic evolution, influenza vaccines",Developed antigenic cartography for flu drift
+David Robertson,University of Glasgow (UK),"Viral genome analysis, molecular evolution",Studied origins of SARS-CoV-2
+Joseph DeRisi,UCSF (USA),"Pathogen discovery, metagenomics","Co-developed ViroChip, identified SARS"
+Michael Emerman,Fred Hutchinson Cancer Center (USA),"HIV evolution, restriction factors",Studied APOBEC3G antiviral mechanisms
+Christian Drosten,Charité – Universitätsmedizin Berlin (Germany),"Coronavirus discovery, diagnostics",Developed first PCR test for SARS-CoV-2
+Marion Koopmans,Erasmus Medical Center (Netherlands),"Zoonotic viruses, pandemic preparedness","Led studies on MERS, avian influenza, and COVID-19 spread"
+Ralph S. Baric,University of North Carolina (USA),"Coronavirus pathogenesis, vaccine development",Developed Remdesivir and studied SARS-like coronaviruses
+Ron A. M. Fouchier,Erasmus Medical Center (Netherlands),"Influenza virus transmission, respiratory viruses",Led H5N1 airborne transmission experiments
+Yoshihiro Kawaoka,University of Wisconsin–Madison (USA),Influenza and Ebola virology,Engineered airborne transmissible H5N1 flu in ferrets
+Peter Piot,London School of Hygiene & Tropical Medicine (UK),"Ebola virus discovery, HIV research","Co-discovered Ebola virus, led UNAIDS"
+Nathan Wolfe,"Metabiota, Stanford University (USA)","Viral emergence, zoonoses",Founded Global Viral Forecasting Initiative
+W. Ian Lipkin,Columbia University (USA),"Pathogen discovery, viral diagnostics","Developed MassTag PCR, identified new emerging viruses"
+Heinz Feldmann,"NIAID, NIH (USA)","Hemorrhagic fevers, Ebola vaccine",Developed rVSV-ZEBOV Ebola vaccine
+Thomas Geisbert,University of Texas Medical Branch (USA),Ebola and Marburg virus therapeutics,Co-developed ZMapp and post-exposure treatments
+Gary Kobinger,Université Laval (Canada),"Viral immunology, monoclonal antibodies",Developed ZMapp for Ebola treatment
+Albert Osterhaus,TiHo Hannover (Germany),"Zoonotic viruses, pandemic surveillance",Discovered human metapneumovirus
+Linda J. Saif,Ohio State University (USA),"Coronaviruses, enteric viral diseases",Studied animal-to-human transmission of coronaviruses
+Jonna Mazet,"University of California, Davis (USA)","One Health, zoonotic disease surveillance",Led USAID PREDICT project identifying 800+ novel viruses
+Jonas Schmidt-Chanasit,Bernhard Nocht Institute (Germany),"Arboviruses, emerging viral infections",Studied mosquito-borne diseases like Zika and dengue
+Hendrik Streeck,University of Bonn (Germany),"HIV research, SARS-CoV-2 immunity",Led seroprevalence study of COVID-19 in Germany
+Alexander Kekulé,Martin Luther University (Germany),"Virology, public health",Analyzed pandemic risks and emerging virus threats
+C. J. Peters,UTMB Galveston (USA),"Hemorrhagic fevers, virus ecology","Led field responses to Ebola, hantavirus outbreaks"
+Daniel Bausch,CEPI (UK),"Epidemic preparedness, Lassa fever",Developed vaccines and diagnostics for emerging viruses
+Arnaud Fontanet,Institut Pasteur (France),"Viral epidemiology, COVID-19 transmission",Analyzed early COVID-19 cases and super-spreader events
+Ilaria Capua,University of Florida (USA),"Avian influenza, viral genomics",Promoted open access to H5N1 genetic sequences
+Jeffery K. Taubenberger,"NIAID, NIH (USA)","Influenza virus history, pandemic flu",Sequenced the 1918 flu genome
+Emmie de Wit,"Rocky Mountain Labs, NIH (USA)","High-pathogenic viruses, coronavirus biology",Characterized SARS-CoV-2 in animal models
+Peter Daszak,EcoHealth Alliance (USA),"Wildlife reservoirs of viruses, pandemic risk",Catalogued bat SARS-like coronaviruses
+Michael T. Osterholm,University of Minnesota (USA),"Pandemic preparedness, epidemiology","Predicted COVID-19 impacts, advised on mitigation"
+Neil Ferguson,Imperial College London (UK),"Epidemiological modeling, pandemic forecasting","Predicted COVID-19 outcomes, influenced UK lockdowns"
+Marc Lipsitch,Harvard T.H. Chan School of Public Health (USA),"Infectious disease modeling, vaccine policy","Modeled SARS, flu pandemics, and COVID-19"
+Christl Donnelly,Imperial College London (UK),"Statistical epidemiology, outbreak control","Analyzed MERS, Ebola, and COVID-19 transmission dynamics"
+John Edmunds,London School of Hygiene & Tropical Medicine (UK),Infectious disease modeling,Developed UK pandemic flu and COVID-19 response models
+Adam Kucharski,London School of Hygiene & Tropical Medicine (UK),"Mathematical epidemiology, superspreading","Modeled Zika, Ebola, and COVID-19 transmission"
+Florian Krammer,Icahn School of Medicine at Mount Sinai (USA),"Vaccine design, influenza virology",Developed universal influenza vaccine candidate
+Peter Palese,Icahn School of Medicine at Mount Sinai (USA),"Influenza virus genetics, RNA viruses",Pioneered reverse genetics for flu vaccines
+Akiko Iwasaki,Yale University (USA),"Viral immunology, mucosal immunity",Developed prime-and-pull vaccine strategy
+Sarah Gilbert,University of Oxford (UK),"Vaccine development, viral vector vaccines",Led development of Oxford-AstraZeneca COVID-19 vaccine
+Kizzmekia Corbett,Harvard T.H. Chan School of Public Health (USA),"Coronavirus vaccines, mRNA vaccine research",Helped design Moderna's mRNA COVID-19 vaccine
+Drew Weissman,University of Pennsylvania (USA),"mRNA vaccine technology, immunology",Co-developed modified mRNA for vaccines
+Katalin Karikó,BioNTech (Germany),"mRNA vaccine innovation, nucleoside modifications",Nobel Prize winner for pioneering mRNA vaccines
+Barney Graham,Morehouse School of Medicine (USA),"Structural vaccine design, RSV and COVID vaccines",Developed stabilized spike protein for mRNA vaccines
+Stanley Plotkin,University of Pennsylvania (USA),"Vaccine development, viral immunology","Developed rubella vaccine, contributed to polio, CMV vaccines"
+Paul Offit,Children’s Hospital of Philadelphia (USA),"Vaccine safety, rotavirus vaccine",Co-developed RotaTeq vaccine against rotavirus
